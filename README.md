@@ -4,11 +4,11 @@
   <img src="Gaurav Sharan Kumar.png" width="500" height="250"/>
 <p align="center">
 
-<a href="https://gauravsharankumar.com">
+<a href="https://www.gauravsharankumar.com">
   <img src="https://img.shields.io/badge/🌐_Portfolio-gauravsharankumar.com-0d1117?style=for-the-badge&labelColor=00ff88&color=0d1117" />
 </a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=BCT+Undergraduate+%40+ACEM%2C+TU;Finance+Lead+%40+AWS+SBG+at+ACEM;MERN+%7C+FastAPI+Full-Stack+Cloud+Developer;AI-ML+Enthusiast;IOE+Rank+9+%E2%80%94+Nationwide+2081+BS)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=BCT+Undergraduate+%40+ACEM%2C+TU;Finance+Lead+%40+AWS+SBG+at+ACEM;MERN+%7C+FastAPI+Full-Stack+%26+Cloud+Developer;AI-ML+Enthusiast;IOE+Rank-9+Nationwide+2081+BS)](https://git.io/typing-svg)
 
 </div>
 
@@ -20,11 +20,11 @@
 const gaurav = {
   name        : "Gaurav Sharan Kumar",
   degree      : "B.E. Computer Technology (BCT)",
-  college     : "ACEM — Advanced College of Engineering and Management",
+  college     : "Advanced College of Engineering and Management",
   university  : "Tribhuvan University",
   location    : "Kalanki, Kathmandu, Nepal 🇳🇵",
   semester    : "5th Sem (Batch: Nov 2024)",
-  portfolio   : "https://gauravsharankumar.com",
+  portfolio   : "https://www.gauravsharankumar.com",
   currentFocus: ["Full-Stack Development", "Cloud Computing", "AI/ML Fundamentals"],
   funFact     : "I built a fully playable 3D chess game from scratch ♟️",
 };
@@ -116,8 +116,8 @@ const gaurav = {
 
 ## `$ ls -la ./projects`
 
-### 🔷 [IOE Gurukul](https://ioegurukul.vercel.app) — *Full-Stack · Solo Build*
-> Online exam platform for IOE students, built around the official TU IOE syllabus, with negative marking, AI tutoring, and a real-time classroom.
+### 🔷 [IOE Gurukul](https://ioegurukul.vercel.app)
+> Online exam preparation platform for IOE students, built around the official TU IOE syllabus, with negative marking, AI tutoring, and a real-time classroom.
 ```
 Stack: React 18 + Vite  ·  FastAPI  ·  MongoDB  ·  Oracle Cloud  ·  Vercel  ·  GitHub Actions  ·  TailwindCSS  ·  KaTeX  ·  Groq API
 ```
@@ -131,7 +131,7 @@ Stack: React 18 + Vite  ·  FastAPI  ·  MongoDB  ·  Oracle Cloud  ·  Vercel  
 
 ---
 
-### 🔷 [NepalMart](https://nepalmart.duckdns.org) — *eCommerce · Full-Stack*
+### 🔷 [NepalMart](https://nepalmart.duckdns.org)
 > eCommerce platform built for Nepal, with local payment and login flows.
 
 ```
@@ -144,8 +144,23 @@ Stack: React  ·  Node.js + Express  ·  MongoDB  ·  Oracle Cloud  ·  GitHub A
 
 ---
 
-### 🔷 [CertiChain](https://github.com/manusharansah/CipherSquad) — *Blockchain · Team Build @ KU HackFest 2025*
-> Tamper-proof certificate issuance & verification on Ethereum — built for KU HackFest 2025.
+### 🔷 [Vantage](https://lunarsitenavigator.vercel.app) **Team Build @ NASA Space App Challenge 2026**
+> Lunar Landing Site Navigator
+
+```
+Stack: Python . JavaScript . Vite . three.js . NASA SPICE . LRO LOLA . Vercel
+```
+
+- A mission-planning and educational web platform for public, educators, and mission planners
+- Find the best landing sites and launch windows on the Moon entirely powered by public NASA data, running fully in the browser
+- My role:
+  - Built the computation engine: SPICE Sun and Earth positions, lunar libration, LOLA terrain horizons, and shadows
+  - Optimized LRO imagery for fast in-browser visualization
+
+---
+
+### 🔷 [CertiChain](https://github.com/gauravsharansah/Project-Docs/tree/main/certichain) **Team Build @ KU HackFest 2025**
+> Tamper-proof certificate issuance & verification on Ethereum.
 
 ```
 Stack: React  ·  Node.js  ·  Solidity  ·  Ethers.js  ·  IPFS (Pinata)  ·  Ganache
@@ -157,8 +172,9 @@ Stack: React  ·  Node.js  ·  Solidity  ·  Ethers.js  ·  IPFS (Pinata)  ·  G
 
 ---
 
-### 🔷 [ToDoFlow](https://github.com/gauravsharansah/ToDoFlow) — *Cross-Platform Task Manager*
-> One codebase for Windows, macOS, Linux, and Android.
+
+### 🔷 [ToDoFlow](https://github.com/gauravsharansah/ToDoFlow)
+> Cross-Platform Task Manager for Windows, macOS, Linux, and Android.
 
 ```
 Stack: JavaScript  ·  Electron  ·  Capacitor  ·  Firebase  ·  GitHub Actions
@@ -169,7 +185,7 @@ Stack: JavaScript  ·  Electron  ·  Capacitor  ·  Firebase  ·  GitHub Actions
 
 ---
 
-### 🔷 [Fulbari Yuba Club Website](https://fulbariyubaclub.vercel.app) — *Full-Stack · Solo Build*
+### 🔷 [Fulbari Yuba Club Website](https://fyc-jakma.vercel.app)
 > Official community website for a youth club in Okhaldhunga, Nepal.
 
 ```
@@ -181,7 +197,7 @@ Stack: React + Vite  ·  Node.js + Express  ·  MongoDB  ·  JWT Auth  ·  Verce
 
 ---
 
-### 🔷 [3D Chess](https://github.com/gauravsharansah/Computer-Graphics-Lab/tree/main/3DChess) — *Python + OpenGL · Solo Build*
+### 🔷 [3D Chess](https://github.com/gauravsharansah/Computer-Graphics-Lab/tree/main/3DChess)
 > A fully playable two-player 3D chess game with complete rules, time controls, and save/load.
 
 ```
@@ -198,8 +214,9 @@ Stack: Python  ·  Pygame  ·  PyOpenGL  ·  NumPy  ·  pywavefront (.obj models
 
 | ☁ | Certification | Issuer |
 |:---:|:---|:---|
-| 🏗 | **AWS Academy Graduate — Cloud Architecting** <br/> <sub>Secure, scalable, and cost-efficient architectures on AWS</sub> | [AWS Academy](https://www.credly.com/go/OJbw75kJ) |
-| ☁ | **AWS Academy Graduate — Cloud Foundations** <br/> <sub>Core AWS cloud concepts, services, security, and pricing</sub> | [AWS Academy](https://www.credly.com/go/yDZecTYF) |
+| 💻 | **AWS Certified Developer - Associate (DVA-C02)** <br/> <sub>Develop, deploy, and debug cloud-based applications on AWS</sub> | [AWS](https://www.credly.com/badges/fe15334d-567a-4333-93b9-6e3f977e7765) |
+| 🏗 | **AWS Academy Graduate: Cloud Architecting** <br/> <sub>Secure, scalable, and cost-efficient architectures on AWS</sub> | [AWS Academy](https://www.credly.com/badges/a560f4d6-aecb-4e7e-a71d-6458acfd02e0) |
+| ☁ | **AWS Academy Graduate: Cloud Foundations** <br/> <sub>Core AWS cloud concepts, services, security, and pricing</sub> | [AWS Academy](https://www.credly.com/badges/3cf623db-2760-45a5-bd06-df341e78836e) |
 | 🤖 | **AWS AI Practitioner Challenge** <br/> <sub>Foundations of AI, ML, and generative AI on AWS</sub> | [Udacity](https://www.udacity.com/certificate/e/b8e8ff84-3bec-11f1-abc3-ef95f2389d7c) |
 
 ---
@@ -216,8 +233,8 @@ Stack: Python  ·  Pygame  ·  PyOpenGL  ·  NumPy  ·  pywavefront (.obj models
 
 | ⚡ | Achievement | Year |
 |:---:|:---|:---:|
-| 🥇 | **IOE Entrance Exam — Rank 9 Nationwide** | 2081 BS |
-| 🏅 | **DMO Topper — Rank 1, Kathmandu District Mathematics Olympiad** | 2080 BS |
+| 🥇 | **IOE Entrance Exam Rank-9 Nationwide** | 2081 BS |
+| 🏅 | **Kathmandu District Mathematics Olympiad Rank-1** | 2080 BS |
 
 ---
 
@@ -235,29 +252,11 @@ Stack: Python  ·  Pygame  ·  PyOpenGL  ·  NumPy  ·  pywavefront (.obj models
 
 ---
 
-## `$ cat currently_running.sh`
-
-```bash
-#!/bin/bash
-
-# Active processes
-learning="Cloud Computing — AWS & Oracle Cloud, deploying and scaling real apps"
-course="Machine Learning & Generative AI — just started, excited about what's ahead"
-building="More projects. Always."
-open_to="Collaborations · Internships · Open Source contributions"
-
-echo "Status: 🟢 Online and shipping"
-```
-
----
-
 ## `$ cat /etc/hobbies`
 
 ```json
 {
-  "⚽  football" : "Favorite sport — love the game, love the grind",
-  "🏏  cricket"  : "Weekend warrior, always up for a match",
-  "♟   chess"    : "Built a 3D chess engine — now obsessed with the real board too",
+  "⚽  football" : "My favorite sport. I love the game and the grind.",
   "🧭  exploration": "New places, new ideas, always curious about what's around the corner"
 }
 ```
