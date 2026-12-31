@@ -214,6 +214,7 @@ Stack: Python  ·  Pygame  ·  PyOpenGL  ·  NumPy  ·  pywavefront (.obj models
 
 | ☁ | Certification | Issuer |
 |:---:|:---|:---|
+| 🏛 | **AWS Certified Solutions Architect - Professional (SAP-C03)** <br/> <sub>Design secure, resilient, and cost-optimized solutions for complex AWS environments</sub> | [AWS](https://www.credly.com/badges/5ef9ba52-c59c-4208-bfb0-d8c98dc8538f) |
 | ⚙ | **AWS Certified DevOps Engineer - Professional (DOP-C02)** <br/> <sub>Automate CI/CD, monitoring, and governance of AWS deployments</sub> | [AWS](https://www.credly.com/badges/a7575005-ceef-43e0-9972-9a96af8645b7) |
 | 💻 | **AWS Certified Developer - Associate (DVA-C02)** <br/> <sub>Develop, deploy, and debug cloud-based applications on AWS</sub> | [AWS](https://www.credly.com/badges/fe15334d-567a-4333-93b9-6e3f977e7765) |
 | 🏗 | **AWS Academy Graduate: Cloud Architecting** <br/> <sub>Secure, scalable, and cost-efficient architectures on AWS</sub> | [AWS Academy](https://www.credly.com/badges/a560f4d6-aecb-4e7e-a71d-6458acfd02e0) |
